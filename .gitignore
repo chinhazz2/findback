@@ -1,0 +1,19 @@
+node_modules/
+.env
+.local/
+dist/
+frontend/public/models/*.tflite
+frontend/public/wasm/
+.findback-backups/
+*.sqlite-wal
+*.sqlite-shm
+
+.history/
+.vscode/
+/temp/
+
+# AGENT
+.agents/
+AGENTS.md
+graphify-out/
+.graphifyignore

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta name="theme-color" content="#154d48" />
+        <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+        <title>FindBack — Tìm lại đồ thất lạc</title>
+        <link rel="stylesheet" href="/src/styles/base.css" />
+        <link rel="stylesheet" href="/src/styles/account.css" />
+        <link rel="stylesheet" href="/src/styles/home.css" />
+        <link rel="stylesheet" href="/src/styles/workspace.css" />
+        <link rel="stylesheet" href="/src/styles/community.css" />
+        <link rel="stylesheet" href="/src/styles/admin.css" />
+        <link rel="stylesheet" href="/features/v2.css" />
+        <link rel="modulepreload" href="/app.js" />
+        <link rel="modulepreload" href="/src/app/bootstrap.js" />
+        <link rel="modulepreload" href="/src/app/router.js" />
+        <link rel="modulepreload" href="/src/services/api.js" />
+        <link rel="modulepreload" href="/src/layouts/header.js" />
+        <link rel="manifest" href="/manifest.webmanifest" />
+    </head>
+    <body>
+        <header id="header"></header>
+        <main id="app" tabindex="-1"><div class="loading" data-i18n="common.connecting">Đang kết nối FindBack…</div></main>
+        <footer>
+            <div class="shell foot">
+                <strong>FindBack</strong
+                ><span data-i18n="footer.tagline">Đồ thất lạc · Kết nối cộng đồng · Bàn giao an toàn</span
+                ><span data-i18n="footer.copyright">© 2026 FindBack — Cộng đồng tìm đồ thất lạc Việt Nam</span>
+            </div>
+        </footer>
+        <div id="toast" role="status" aria-live="polite"></div>
+        <dialog id="dialog">
+            <form id="dialog-form">
+                <h2 id="dialog-title"></h2>
+                <p id="dialog-note"></p>
+                <label id="dialog-field"
+                    ><span data-i18n="dialog.reasonLabel">Lý do</span><textarea
+                        name="reason"
+                        minlength="10"
+                        maxlength="1000"
+                        required
+                    ></textarea>
+                </label>
+                <div class="actions">
+                    <button type="button" class="secondary" id="dialog-cancel" data-i18n="common.cancel">Hủy</button
+                    ><button class="primary" id="dialog-ok" data-i18n="common.confirm">Xác nhận</button>
+                </div>
+            </form>
+        </dialog>
+        <script type="module" src="/app.js"></script>
+    </body>
+</html>
